@@ -41,6 +41,7 @@ This lab demonstrates intermediate system administration skills including hybrid
 2. Added `<tenant>.onmicrosoft.com` as an Alternative UPN Suffix in Active Directory Domains and Trusts on DC01. <br />
  <br>
 <img src="https://github.com/user-attachments/assets/237ffabb-c71a-4fcc-8b98-c90e42b508da" height="80%" width="80%" alt="Launch VMs"/>
+ <br>
 <br />
 <br />
 3. Executed a PowerShell script on DC01 to bulk-update the User Principal Name (UPN) suffix and set the `Country` (`US`) usage location attribute across all 20 users in the `Staff` OU (`HR`, `IT`, and `Sales`). <br />
