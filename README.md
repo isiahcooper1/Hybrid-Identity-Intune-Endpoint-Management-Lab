@@ -47,14 +47,15 @@ This lab demonstrates intermediate system administration skills including hybrid
 <br />
 3. Executed a PowerShell script on DC01 to bulk-update the User Principal Name (UPN) suffix and set the `Country` (`US`) usage location attribute across all 20 users in the `Staff` OU (`HR`, `IT`, and `Sales`). <br />
  <br>
- <br>
 <img src="https://github.com/user-attachments/assets/d149550d-a19e-489f-89e5-6737a48ad888" height="80%" width="80%" alt="Launch VMs"/>
+ <br>
 <br />
 <br />
 4. Installed and configured Microsoft Entra Connect Sync on DC01 using Password Hash Synchronization, scoping OU filtering exclusively to the `Staff` OU to keep built-in and service accounts isolated on-premises. <br />
  <br>
  <br>
 <img src="https://github.com/user-attachments/assets/ae29bcfa-57c7-4253-9d27-06064798525d" height="80%" width="80%" alt="Launch VMs"/>
+ <br>
 <br />
 <br />
 5. Verified on-premises user synchronization in the Microsoft 365 Admin Center and assigned Microsoft 365 Business Premium licenses to test users. <br />
@@ -63,30 +64,35 @@ This lab demonstrates intermediate system administration skills including hybrid
 <img src="https://github.com/user-attachments/assets/80d9c288-6b48-40eb-972b-385f2e243298" height="80%" width="80%" alt="Server Network"/>
 <br />
 <img src="https://github.com/user-attachments/assets/b43c0ea7-4641-48c1-923d-7d39d44e5635" height="80%" width="80%" alt="Server Network"/>
+ <br>
 <br />
 <br />
 6. Configured Microsoft Intune MDM auto-enrollment scope in Entra ID for all licensed users. <br />
  <br>
  <br>
 <img src="" height="80%" width="80%" alt="Server Network"/>
+ <br>
 <br />
 <br />
 7. Created and enabled a Conditional Access policy (`CA01 - Require MFA for All Users`) requiring multifactor authentication across all cloud apps while excluding emergency break-glass admin accounts. <br />
  <br>
  <br>
 <img src="https://github.com/user-attachments/assets/ddce4a74-ac2b-41df-8c88-33c3af167d8c" height="80%" width="80%" alt="Server Network"/>
+ <br>
 <br />
 <br />
 8. Created an Intune Windows compliance policy (`WIN11 - Corporate Compliance Baseline`) enforcing BitLocker encryption, Secure Boot, Windows Defender Antivirus, Firewall, and password complexity. <br />
  <br>
  <br>
 <img src="https://github.com/user-attachments/assets/20b44640-717b-439e-90f9-188c4ad355dc" width="80%" alt="Active Directory"/>
+ <br>
 <br />
 <br />
 9. Deployed an Intune Settings Catalog configuration profile (`WIN11 - OneDrive Auto-Sign-In`) to silently sign in users to OneDrive and redirect Windows known folders. <br/>
  <br>
  <br>
 <img src="https://github.com/user-attachments/assets/c03ba624-abd5-470d-baa8-214a51ff5e8d" height="80%" width="80%" alt="DNS reverse Lookup"/>
+ <br>
 <br />
 <br />
 10. Joined the Windows 11 client VM (`WS02`) directly to Microsoft Entra ID using a synced `corp.lab` user account, completing MFA registration and automatic Intune MDM enrollment.  <br/>
@@ -95,12 +101,14 @@ This lab demonstrates intermediate system administration skills including hybrid
 <img src="https://github.com/user-attachments/assets/9c2c1acf-352d-4513-8b5f-b728289683d3"  height="80%" width="80%" alt="DNS Forward Lookup"/>
  <br>
 <img src="https://github.com/user-attachments/assets/938185e3-7ced-4391-8919-b51d22e797ba" height="80%" width="80%" alt="DNS reverse Lookup"/>
+ <br>
 <br />
 <br />
 11. Verified cloud join and MDM enrollment status locally on `WS02` using `dsregcmd /status` and confirmed the device reported as **Compliant** in the Microsoft Intune Admin Center. <br/>
  <br>
  <br>
 <img src="https://github.com/user-attachments/assets/3abf43e3-26fe-427a-86aa-e08b73a43298" height="80%" width="80%" alt="Static IPv4"/>
+ <br>
 <br />
 <br />
 
