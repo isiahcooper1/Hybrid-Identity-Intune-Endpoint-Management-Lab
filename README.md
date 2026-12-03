@@ -31,7 +31,7 @@ This lab demonstrates intermediate system administration skills including hybrid
 <h2>Walk-through:</h2>
 <br>
 <p align="center">
-1. Provisioned a Microsoft 365 Business Premium tenant (<tenant>.onmicrosoft.com) and created a cloud-only Global Administrator break-glass account to prevent administrative lockouts. <br />
+1. Provisioned a Microsoft 365 Business Premium tenant (tenant.onmicrosoft.com) and created a cloud-only Global Administrator break-glass account to prevent administrative lockouts. <br />
  <br>
 <img src="https://github.com/user-attachments/assets/80ce536f-eec3-4900-b434-a79970bae548" height="80%" width="80%" alt="Launch VMs"/>
 <br />
