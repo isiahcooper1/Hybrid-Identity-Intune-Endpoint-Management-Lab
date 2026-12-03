@@ -60,22 +60,22 @@ This lab demonstrates intermediate system administration skills including hybrid
 <img src="https://github.com/user-attachments/assets/b43c0ea7-4641-48c1-923d-7d39d44e5635" height="80%" width="80%" alt="Server Network"/>
 <br />
 <br />
-6. Configured Microsoft Intune MDM auto-enrollment scope in Entra ID for all licensed users.
+6. Configured Microsoft Intune MDM auto-enrollment scope in Entra ID for all licensed users. <br />
  <br>
 <img src="" height="80%" width="80%" alt="Server Network"/>
 <br />
 <br />
-7. Created and enabled a Conditional Access policy (`CA01 - Require MFA for All Users`) requiring multifactor authentication across all cloud apps while excluding emergency break-glass admin accounts.
+7. Created and enabled a Conditional Access policy (`CA01 - Require MFA for All Users`) requiring multifactor authentication across all cloud apps while excluding emergency break-glass admin accounts. <br />
  <br>
 <img src="https://github.com/user-attachments/assets/ddce4a74-ac2b-41df-8c88-33c3af167d8c" height="80%" width="80%" alt="Server Network"/>
 <br />
 <br />
-8. Created an Intune Windows compliance policy (`WIN11 - Corporate Compliance Baseline`) enforcing BitLocker encryption, Secure Boot, Windows Defender Antivirus, Firewall, and password complexity.
+8. Created an Intune Windows compliance policy (`WIN11 - Corporate Compliance Baseline`) enforcing BitLocker encryption, Secure Boot, Windows Defender Antivirus, Firewall, and password complexity. <br />
  <br>
 <img src="https://github.com/user-attachments/assets/20b44640-717b-439e-90f9-188c4ad355dc" width="80%" alt="Active Directory"/>
 <br />
 <br />
-9. Deployed an Intune Settings Catalog configuration profile (`WIN11 - OneDrive Auto-Sign-In`) to silently sign in users to OneDrive and redirect Windows known folders.<br/>
+9. Deployed an Intune Settings Catalog configuration profile (`WIN11 - OneDrive Auto-Sign-In`) to silently sign in users to OneDrive and redirect Windows known folders. <br/>
  <br>
 <img src="https://github.com/user-attachments/assets/c03ba624-abd5-470d-baa8-214a51ff5e8d" height="80%" width="80%" alt="DNS reverse Lookup"/>
 <br />
